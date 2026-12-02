@@ -1,8 +1,8 @@
 function validateform(){
     event.preventDefault();
-    let x=document.getElementById["fname"].value;
-    let y=document.getElementById["email"].value;
-    let z=document.getElementById["message"].value;
+    let x=document.forms["myForm"]["fname"].value;
+    let y=document.forms["myForm"]["email"].value;
+    let z=document.forms["myForm"]["message"].value;
 
     if(x===""){
         alert("Name must be filled out");
