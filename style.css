@@ -104,3 +104,7 @@ footer{
         color:black;
     }
 }
+
+textarea{
+    resize:none;
+}
