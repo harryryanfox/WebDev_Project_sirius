@@ -4,17 +4,17 @@ function validateform(){
     let y=document.forms["myForm"]["email"].value;
     let z=document.forms["myForm"]["message"].value;
 
-    if(x==""){
+    if(x===""){
         alert("Name must be filled out");
         return;
     }
 
-    if(y==""){
+    if(y===""){
     alert("Email must be filled out");
     return;
     }
 
-    if(z==""){
+    if(z===""){
         alert("Message must be filled out");
         return;
     }
