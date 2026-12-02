@@ -1,17 +1,17 @@
 function validateform(){
     event.preventDefault();
-    let x=document.forms["myForm"]["fname"].value;
-    let y=document.forms["myForm"]["email"].value;
-    let z=document.forms["myForm"]["message"].value;
+    let x=document.getElementById["fname"].value;
+    let y=document.getElementById["email"].value;
+    let z=document.getElementById["message"].value;
 
     if(x===""){
         alert("Name must be filled out");
         return;
     }
 
-    if(y===""){
-    alert("Email must be filled out");
-    return;
+    let emailvalidity=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailvalidity.test(email)){
+        alert("Email is invalid");
     }
 
     if(z===""){
